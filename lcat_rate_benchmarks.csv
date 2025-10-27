@@ -1,0 +1,17 @@
+labor_category,experience_level,soc_code,bls_occupation,bls_employee_wage,contractor_multiplier,min_rate,median_rate,max_rate,data_source,notes
+Software Developer I,0-3 years,15-1252,Software Developers,63.59,1.5,81.08,95.39,109.69,BLS May 2024 (converted to contractor rates),low multiplier applied to BLS employee wage
+Software Developer II,3-7 years,15-1252,Software Developers,63.59,1.75,94.59,111.28,127.97,BLS May 2024 (converted to contractor rates),median multiplier applied to BLS employee wage
+Software Developer III,7+ years,15-1252,Software Developers,63.59,2.0,108.1,127.18,146.26,BLS May 2024 (converted to contractor rates),high multiplier applied to BLS employee wage
+Senior Software Engineer,10+ years,15-1252,Software Developers,63.59,2.0,108.1,127.18,146.26,BLS May 2024 (converted to contractor rates),high multiplier applied to BLS employee wage
+Data Scientist I,0-3 years,15-2051,Data Scientists,54.13,1.75,80.52,94.73,108.94,BLS May 2024 (converted to contractor rates),median multiplier applied to BLS employee wage
+Data Scientist II,3-7 years,15-2051,Data Scientists,54.13,2.0,92.02,108.26,124.5,BLS May 2024 (converted to contractor rates),high multiplier applied to BLS employee wage
+Data Scientist III,7+ years,15-2051,Data Scientists,54.13,2.0,92.02,108.26,124.5,BLS May 2024 (converted to contractor rates),high multiplier applied to BLS employee wage
+AI/ML Engineer,5+ years,15-1221,Computer and Information Research Scientists,73.03,2.0,124.15,146.06,167.97,BLS May 2024 (converted to contractor rates),high multiplier applied to BLS employee wage
+Business Analyst I,0-3 years,15-1211,Computer Systems Analysts,50.34,1.5,64.18,75.51,86.84,BLS May 2024 (converted to contractor rates),low multiplier applied to BLS employee wage
+Business Analyst II,3-7 years,15-1211,Computer Systems Analysts,50.34,1.75,74.88,88.09,101.31,BLS May 2024 (converted to contractor rates),median multiplier applied to BLS employee wage
+Senior Business Analyst,7+ years,15-1211,Computer Systems Analysts,50.34,2.0,85.58,100.68,115.78,BLS May 2024 (converted to contractor rates),high multiplier applied to BLS employee wage
+Management Consultant,5+ years,13-1111,Management Analysts,48.09,2.0,81.75,96.18,110.61,BLS May 2024 (converted to contractor rates),high multiplier applied to BLS employee wage
+Strategic Advisor,10+ years,13-1111,Management Analysts,48.09,2.0,81.75,96.18,110.61,BLS May 2024 (converted to contractor rates),high multiplier applied to BLS employee wage
+Program Manager I,3-7 years,11-3021,Computer and Information Systems Managers,81.29,1.75,120.92,142.26,163.6,BLS May 2024 (converted to contractor rates),median multiplier applied to BLS employee wage
+Program Manager II,7+ years,11-3021,Computer and Information Systems Managers,81.29,2.0,138.19,162.58,186.97,BLS May 2024 (converted to contractor rates),high multiplier applied to BLS employee wage
+Administrative Support,Any,43-6014,Secretaries and Administrative Assistants,21.27,1.5,27.12,31.91,36.69,BLS May 2024 (converted to contractor rates),low multiplier applied to BLS employee wage

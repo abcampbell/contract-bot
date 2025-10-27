@@ -1,0 +1,72 @@
+labor_category,experience_level,soc_code,bls_occupation,bls_employee_wage,contractor_multiplier,min_rate,median_rate,max_rate,data_source,notes
+Software Developer I,0-3 years,15-1252,Software Developers,63.59,1.5,81.08,95.39,109.69,BLS May 2024,low multiplier
+Software Developer II,3-7 years,15-1252,Software Developers,63.59,1.75,94.59,111.28,127.97,BLS May 2024,median multiplier
+Software Developer III,7+ years,15-1252,Software Developers,63.59,2.0,108.1,127.18,146.26,BLS May 2024,high multiplier
+Senior Software Engineer,10+ years,15-1252,Software Developers,63.59,2.0,108.1,127.18,146.26,BLS May 2024,high multiplier
+Lead Software Engineer,12+ years,15-1252,Software Developers,63.59,2.0,108.1,127.18,146.26,BLS May 2024,high multiplier
+Web Developer I,0-3 years,15-1255,Web Developers,40.01,1.5,51.01,60.02,69.02,BLS May 2024,low multiplier
+Web Developer II,3-7 years,15-1255,Web Developers,40.01,1.75,59.51,70.02,80.52,BLS May 2024,median multiplier
+Senior Web Developer,7+ years,15-1255,Web Developers,40.01,2.0,68.02,80.02,92.02,BLS May 2024,high multiplier
+QA Analyst I,0-3 years,15-1256,Software Quality Assurance Analysts,48.29,1.5,61.57,72.44,83.3,BLS May 2024,low multiplier
+QA Analyst II,3-7 years,15-1256,Software Quality Assurance Analysts,48.29,1.75,71.83,84.51,97.18,BLS May 2024,median multiplier
+Senior QA Engineer,7+ years,15-1256,Software Quality Assurance Analysts,48.29,2.0,82.09,96.58,111.07,BLS May 2024,high multiplier
+Data Analyst I,0-3 years,15-2051,Data Scientists,54.13,1.5,69.02,81.2,93.37,BLS May 2024,low multiplier
+Data Scientist I,0-3 years,15-2051,Data Scientists,54.13,1.75,80.52,94.73,108.94,BLS May 2024,median multiplier
+Data Scientist II,3-7 years,15-2051,Data Scientists,54.13,2.0,92.02,108.26,124.5,BLS May 2024,high multiplier
+Data Scientist III,7+ years,15-2051,Data Scientists,54.13,2.0,92.02,108.26,124.5,BLS May 2024,high multiplier
+Senior Data Scientist,10+ years,15-2051,Data Scientists,54.13,2.0,92.02,108.26,124.5,BLS May 2024,high multiplier
+Principal Data Scientist,12+ years,15-1221,Computer and Information Research Scientists,73.03,2.0,124.15,146.06,167.97,BLS May 2024,high multiplier
+AI/ML Engineer I,3-7 years,15-1221,Computer and Information Research Scientists,73.03,1.75,108.63,127.8,146.97,BLS May 2024,median multiplier
+AI/ML Engineer II,7+ years,15-1221,Computer and Information Research Scientists,73.03,2.0,124.15,146.06,167.97,BLS May 2024,high multiplier
+Senior AI/ML Engineer,10+ years,15-1221,Computer and Information Research Scientists,73.03,2.0,124.15,146.06,167.97,BLS May 2024,high multiplier
+Information Security Analyst I,0-3 years,15-1212,Information Security Analysts,57.59,1.75,85.67,100.78,115.9,BLS May 2024,median multiplier
+Information Security Analyst II,3-7 years,15-1212,Information Security Analysts,57.59,2.0,97.9,115.18,132.46,BLS May 2024,high multiplier
+Senior Security Engineer,7+ years,15-1299-01,Information Security Engineers,62.0,2.0,105.4,124.0,142.6,BLS May 2024,high multiplier
+Lead Security Architect,10+ years,15-1299-01,Information Security Engineers,62.0,2.0,105.4,124.0,142.6,BLS May 2024,high multiplier
+Database Administrator I,0-3 years,15-1242,Database Administrators,48.34,1.5,61.63,72.51,83.39,BLS May 2024,low multiplier
+Database Administrator II,3-7 years,15-1242,Database Administrators,48.34,1.75,71.91,84.59,97.28,BLS May 2024,median multiplier
+Senior Database Administrator,7+ years,15-1242,Database Administrators,48.34,2.0,82.18,96.68,111.18,BLS May 2024,high multiplier
+Database Architect,7+ years,15-1243,Database Architects,56.9,2.0,96.73,113.8,130.87,BLS May 2024,high multiplier
+Systems Administrator I,0-3 years,15-1244,Network and Computer Systems Administrators,44.89,1.5,57.23,67.34,77.44,BLS May 2024,low multiplier
+Systems Administrator II,3-7 years,15-1244,Network and Computer Systems Administrators,44.89,1.75,66.77,78.56,90.34,BLS May 2024,median multiplier
+Senior Systems Administrator,7+ years,15-1244,Network and Computer Systems Administrators,44.89,2.0,76.31,89.78,103.25,BLS May 2024,high multiplier
+Network Architect,7+ years,15-1241,Computer Network Architects,59.68,2.0,101.46,119.36,137.26,BLS May 2024,high multiplier
+Cloud Engineer I,3-7 years,15-1299-08,Cloud Architects,72.0,1.75,107.1,126.0,144.9,BLS May 2024,median multiplier
+Cloud Engineer II,7+ years,15-1299-08,Cloud Architects,72.0,2.0,122.4,144.0,165.6,BLS May 2024,high multiplier
+Cloud Architect,10+ years,15-1299-08,Cloud Architects,72.0,2.0,122.4,144.0,165.6,BLS May 2024,high multiplier
+DevOps Engineer I,3-7 years,15-1299-09,DevOps Engineers,65.0,1.75,96.69,113.75,130.81,BLS May 2024,median multiplier
+DevOps Engineer II,7+ years,15-1299-09,DevOps Engineers,65.0,2.0,110.5,130.0,149.5,BLS May 2024,high multiplier
+Senior DevOps Engineer,10+ years,15-1299-09,DevOps Engineers,65.0,2.0,110.5,130.0,149.5,BLS May 2024,high multiplier
+Business Analyst I,0-3 years,15-1211,Computer Systems Analysts,50.34,1.5,64.18,75.51,86.84,BLS May 2024,low multiplier
+Business Analyst II,3-7 years,15-1211,Computer Systems Analysts,50.34,1.75,74.88,88.09,101.31,BLS May 2024,median multiplier
+Senior Business Analyst,7+ years,15-1211,Computer Systems Analysts,50.34,2.0,85.58,100.68,115.78,BLS May 2024,high multiplier
+Lead Business Analyst,10+ years,15-1211,Computer Systems Analysts,50.34,2.0,85.58,100.68,115.78,BLS May 2024,high multiplier
+Management Consultant,5+ years,13-1111,Management Analysts,48.09,2.0,81.75,96.18,110.61,BLS May 2024,high multiplier
+Senior Management Consultant,10+ years,13-1111,Management Analysts,48.09,2.0,81.75,96.18,110.61,BLS May 2024,high multiplier
+Principal Consultant,15+ years,13-1111,Management Analysts,48.09,2.0,81.75,96.18,110.61,BLS May 2024,high multiplier
+Strategic Advisor,12+ years,13-1111,Management Analysts,48.09,2.0,81.75,96.18,110.61,BLS May 2024,high multiplier
+Financial Analyst I,0-3 years,13-2051,Financial Analysts,48.77,1.5,62.18,73.16,84.13,BLS May 2024,low multiplier
+Financial Analyst II,3-7 years,13-2051,Financial Analysts,48.77,1.75,72.55,85.35,98.15,BLS May 2024,median multiplier
+Senior Financial Analyst,7+ years,13-2051,Financial Analysts,48.77,2.0,82.91,97.54,112.17,BLS May 2024,high multiplier
+Project Manager I,3-7 years,11-3021,Computer and Information Systems Managers,81.29,1.75,120.92,142.26,163.6,BLS May 2024,median multiplier
+Project Manager II,7+ years,11-3021,Computer and Information Systems Managers,81.29,2.0,138.19,162.58,186.97,BLS May 2024,high multiplier
+Senior Project Manager,10+ years,11-3021,Computer and Information Systems Managers,81.29,2.0,138.19,162.58,186.97,BLS May 2024,high multiplier
+Program Manager I,7+ years,11-3021,Computer and Information Systems Managers,81.29,2.0,138.19,162.58,186.97,BLS May 2024,high multiplier
+Program Manager II,10+ years,11-3021,Computer and Information Systems Managers,81.29,2.0,138.19,162.58,186.97,BLS May 2024,high multiplier
+Senior Program Manager,12+ years,11-3021,Computer and Information Systems Managers,81.29,2.0,138.19,162.58,186.97,BLS May 2024,high multiplier
+Mechanical Engineer I,0-3 years,17-2141,Mechanical Engineers,48.86,1.5,62.3,73.29,84.28,BLS May 2024,low multiplier
+Mechanical Engineer II,3-7 years,17-2141,Mechanical Engineers,48.86,1.75,72.68,85.5,98.33,BLS May 2024,median multiplier
+Senior Mechanical Engineer,7+ years,17-2141,Mechanical Engineers,48.86,2.0,83.06,97.72,112.38,BLS May 2024,high multiplier
+Electrical Engineer I,0-3 years,17-2071,Electrical Engineers,53.47,1.5,68.17,80.2,92.24,BLS May 2024,low multiplier
+Electrical Engineer II,3-7 years,17-2071,Electrical Engineers,53.47,1.75,79.54,93.57,107.61,BLS May 2024,median multiplier
+Senior Electrical Engineer,7+ years,17-2071,Electrical Engineers,53.47,2.0,90.9,106.94,122.98,BLS May 2024,high multiplier
+Systems Engineer I,0-3 years,17-2199,"Engineers, All Other",52.95,1.5,67.51,79.43,91.34,BLS May 2024,low multiplier
+Systems Engineer II,3-7 years,17-2199,"Engineers, All Other",52.95,1.75,78.76,92.66,106.56,BLS May 2024,median multiplier
+Senior Systems Engineer,7+ years,17-2199,"Engineers, All Other",52.95,2.0,90.02,105.9,121.78,BLS May 2024,high multiplier
+Help Desk Technician,0-2 years,15-1232,Computer User Support Specialists,28.16,1.5,35.9,42.24,48.58,BLS May 2024,low multiplier
+Technical Support Specialist I,2-5 years,15-1232,Computer User Support Specialists,28.16,1.5,35.9,42.24,48.58,BLS May 2024,low multiplier
+Technical Support Specialist II,5+ years,15-1231,Computer Network Support Specialists,32.77,1.75,48.75,57.35,65.95,BLS May 2024,median multiplier
+Administrative Assistant,Any,43-6014,Secretaries and Administrative Assistants,21.27,1.5,27.12,31.91,36.69,BLS May 2024,low multiplier
+Executive Assistant,5+ years,43-6011,Executive Secretaries and Executive Administrative Assistants,32.19,1.75,47.88,56.33,64.78,BLS May 2024,median multiplier
+Administrative Support Specialist,3+ years,43-6014,Secretaries and Administrative Assistants,21.27,1.5,27.12,31.91,36.69,BLS May 2024,low multiplier
+Office Manager,5+ years,43-1011,First-Line Supervisors of Office Support Workers,31.02,1.75,46.14,54.28,62.43,BLS May 2024,median multiplier
