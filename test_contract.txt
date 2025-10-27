@@ -1,0 +1,18 @@
+TEST CONTRACT
+
+Subcontractor: ACME Technology Solutions
+Prime Contract: TEST-2025-001
+Contract Value: $312,000
+Period of Performance: January 1, 2025 - December 31, 2025
+
+LABOR CATEGORIES AND RATES:
+- Software Developer II: $150/hour (2,080 hours/year)
+
+STATEMENT OF WORK:
+The contractor shall provide software development support services as needed
+to assist with application development and maintenance activities.
+
+Deliverables: As requested by the Government
+Performance Metrics: TBD
+
+This is a sole source award.
