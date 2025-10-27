@@ -1,5 +1,9 @@
 # Contract Bot - Frontend Guide
 
+**NOW USING CONTRACT BOT DOGE ANALYSIS!**
+
+The frontend now runs the **Contract Bot DOGE Efficiency Analyzer** instead of the DEREG deregulatory analysis.
+
 ## Quick Start
 
 ### Option 1: Double-click the BAT file (WITH Poetry)
@@ -41,57 +45,63 @@ python run_app.py
 
 ## What You'll See
 
-The frontend is the **unclass dereg Streamlit application** which now includes contract analysis capabilities.
+The frontend is the **Contract Bot DOGE Efficiency Analyzer** - a dedicated web interface for analyzing government contracts.
 
 ### Main Interface Features:
 
 1. **Document Upload**
-   - Upload PDF, TXT, or Markdown files
-   - Preview document contents
-   - Size limits and validation
+   - Upload TXT, MD, ODT, or PDF files
+   - Preview contract contents
+   - Size and token count display
 
 2. **Model Selection**
    - Choose Claude 3.5, 3.7, or 4.0 Sonnet
-   - See pricing and capabilities
-   - Real-time cost estimates
+   - See pricing per model
+   - Real-time cost estimates (~$0.02-0.10 per contract)
 
-3. **Analysis Options**
-   - DODD deregulatory analysis (existing)
-   - Contract efficiency analysis (new - needs UI integration)
-   - Custom prompts and settings
+3. **DOGE Analysis**
+   - Fraud, Waste & Abuse indicators
+   - Competition issues (sole source, barriers)
+   - Duplicative work identification
+   - Best practice violations (FAR compliance)
 
 4. **Results Display**
-   - Formatted analysis results
-   - Cost and token usage
-   - Export to Markdown
-   - Download reports
+   - **1-10 Efficiency Score** with visual bar
+   - Critical red flags highlighted
+   - Findings organized by category
+   - Severity levels (Critical/High/Medium/Low)
+   - Actionable recommendations prioritized
+   - Positive aspects identified
 
-5. **Context Viewer**
-   - View Executive Orders
-   - SecDef memos
-   - Reference documents
+5. **Export Options**
+   - Download results as JSON
+   - Analysis metadata included
+   - Token usage and cost tracking
 
 ---
 
 ## Current State
 
 ### ✅ What's Working:
-- **Backend:** Contract analysis module fully integrated
-- **CLI:** Can run contract analysis from command line
+- **Frontend:** Contract Bot DOGE Analyzer web interface ⭐ **FULLY INTEGRATED**
+- **Backend:** Complete DOGE scoring logic
+- **CLI:** Command line tool also available
 - **Data:** 71-category LCAT database available
-- **API:** All analysis functions ready
+- **File Support:** TXT, MD, ODT formats
 
-### 🔨 What Needs UI Work:
-The Streamlit frontend was built for **DODD analysis**, not contracts yet.
+### 🎯 Features:
+- **1-10 Efficiency Score** - Visual scoring with color-coded status
+- **Fraud/Waste/Abuse Detection** - Identifies inflated pricing, vague scopes, oversight gaps
+- **Competition Analysis** - Flags sole source, barriers to entry, bid rigging
+- **Duplication Detection** - Finds overlapping work and consolidation opportunities
+- **Best Practices** - Checks FAR compliance, deliverable clarity, performance metrics
 
-To add contract analysis to the UI, you'd need to:
-1. Edit `unclass/src/dereg/app/streamlit_app.py`
-2. Add "Contract Analysis" tab/section
-3. Wire up contract upload and analysis
-4. Display DOGE scoring results
-
-**For now, use the CLI interface:**
+**Both interfaces work:**
 ```bash
+# Web Interface (Streamlit)
+launch_frontend.bat
+
+# CLI Interface
 python contract_doge_scorer.py your_contract.pdf
 ```
 
