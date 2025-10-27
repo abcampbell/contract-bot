@@ -2,7 +2,7 @@
 
 ## Quick Start
 
-### Option 1: Double-click the BAT file
+### Option 1: Double-click the BAT file (WITH Poetry)
 ```
 📁 C:\Users\alex\contract.bot\launch_frontend.bat
 ```
@@ -11,10 +11,30 @@ Just double-click this file and it will:
 2. Open your browser to http://localhost:8501
 3. Show the dereg analysis interface
 
-### Option 2: Command Line
+**Requires:** Poetry installed and in PATH
+
+### Option 2: Double-click the BAT file (WITHOUT Poetry)
+```
+📁 C:\Users\alex\contract.bot\launch_frontend_no_poetry.bat
+```
+This version uses standard pip instead of Poetry:
+1. Installs dependencies using pip (first run)
+2. Starts the Streamlit web server
+3. Opens browser to http://localhost:8501
+
+**Requires:** Only Python 3.10+ installed
+
+### Option 3: Command Line (WITH Poetry)
 ```bash
 cd C:\Users\alex\contract.bot\unclass
 poetry run python run_app.py
+```
+
+### Option 4: Command Line (WITHOUT Poetry)
+```bash
+cd C:\Users\alex\contract.bot\unclass
+pip install pandas python-dotenv requests beautifulsoup4 selenium anthropic pypdf2 pdfplumber tiktoken streamlit
+python run_app.py
 ```
 
 ---
@@ -195,7 +215,42 @@ Results displayed in browser
 
 ## Files
 
-- **Launch:** `launch_frontend.bat`
+- **Launch (Poetry):** `launch_frontend.bat`
+- **Launch (No Poetry):** `launch_frontend_no_poetry.bat` ⭐ **Use this if Poetry not installed**
 - **CLI Tool:** `contract_doge_scorer.py`
 - **Frontend Code:** `unclass/src/dereg/app/streamlit_app.py`
 - **This Guide:** `FRONTEND_GUIDE.md`
+
+## Troubleshooting
+
+### Error: 'poetry' is not recognized
+
+**Problem:** You see this error when running `launch_frontend.bat`:
+```
+'poetry' is not recognized as an internal or external command
+```
+
+**Solution:** Use the alternative launcher instead:
+```
+📁 launch_frontend_no_poetry.bat
+```
+
+This version uses standard Python pip instead of Poetry.
+
+### Installing Poetry (Optional)
+
+If you want to use Poetry for dependency management:
+
+1. **Install Poetry:**
+```bash
+pip install poetry
+```
+
+2. **Add Poetry to PATH** (if not automatic):
+   - Windows: Add `%APPDATA%\Python\Scripts` to your PATH environment variable
+   - Or use the full path: `python -m poetry`
+
+3. **Then use the Poetry launcher:**
+```
+📁 launch_frontend.bat
+```
