@@ -6,6 +6,15 @@ echo ========================================
 echo Contract Bot - Web Interface
 echo ========================================
 echo.
+echo Installing dependencies (first run)...
+echo.
+
+cd "%~dp0unclass"
+
+REM Install dependencies using Poetry
+python -m poetry install --no-interaction
+
+echo.
 echo Starting Streamlit web application...
 echo.
 echo Once started, open your browser to:
@@ -15,7 +24,6 @@ echo Press Ctrl+C to stop the server
 echo ========================================
 echo.
 
-cd "%~dp0unclass"
-poetry run python run_app.py
+python -m poetry run python run_app.py
 
 pause
